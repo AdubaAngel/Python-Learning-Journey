@@ -1,3 +1,4 @@
+import math
 # Fundamentals
 
 # Variables
@@ -34,28 +35,54 @@ print(course_name[:])
 
 # Escape Sequences
 
-#course = 'Python \"Programming'  #\ is an escape character and \" is an escape sequence
+# course = 'Python \"Programming'  #\ is an escape character and \" is an escape sequence
 course = "python programming"
 print(course)
 
-#Formatted String 
+# Formatted String
 first = "Angel"
 last = "Aduba"
 full = f"{first} {last}"
 print(full)
-full_with_len = f"{len(first)} {last}" #Calling the len() function here to get the length of this string. When using formated strings, you can put any valid expressions in between curly braces
+# Calling the len() function here to get the length of this string. When using formated strings, you can put any valid expressions in between curly braces
+full_with_len = f"{len(first)} {last}"
 print(full_with_len)
 
-#String Functions
+# String Functions
 
-#The len() function is not only limited to strings. It is general purpose. 
-#Everything in python is an object and objects have functions we call methods that we can access using the dot (.) notation 
-print(course.upper())#As the name suggests, transforms the string to upper
-print(course.lower())#This method transforms the string to lower case
-print(course.title()) #This method will capitalize the first letter of every word
-print(course.strip())#Trim any white space at the beginning or end of yyour string. This is useful when we recieve input from the user. 
-print(course.find("pro"))#Find the index of any input, however it is case sensitive, so you must be careful with that
-print(course.replace("p", "j"))#Replacing the first input with the second, replace p with j
-print("pro" in course)#Check for the existence of a character or a sequence of characters in your string. This expression returns a boolean while find() returns the index
-print("swift" not in course)#Check if our string does not contain a charcter or sequence of characters
+# The len() function is not only limited to strings. It is general purpose.
+# Everything in python is an object and objects have functions we call methods that we can access using the dot (.) notation
+print(course.upper())  # As the name suggests, transforms the string to upper
+print(course.lower())  # This method transforms the string to lower case
+# This method will capitalize the first letter of every word
+print(course.title())
+# Trim any white space at the beginning or end of yyour string. This is useful when we recieve input from the user.
+print(course.strip())
+# Find the index of any input, however it is case sensitive, so you must be careful with that
+print(course.find("pro"))
+# Replacing the first input with the second, replace p with j
+print(course.replace("p", "j"))
+print("pro" in course)  # Check for the existence of a character or a sequence of characters in your string. This expression returns a boolean while find() returns the index
+# Check if our string does not contain a charcter or sequence of characters
+print("swift" not in course)
 
+
+# NUMBERS IN PYTHON
+# We have 3 types of numbers in python
+x = 1  # Integer
+y = 1.1  # Float
+# Complex numbers are for example a + bi where i is the imaginary number
+z = 1 + 2j  # j is now the imaginary number
+
+# NUMBER FUNCTIONS
+print(round(2.9))
+print(abs(-2.9))  # Returns the absolute number
+print(math.ceil(2.2))  # Getting the cieling of a number
+
+#Other useful functions
+x = input("x: ") #Gets inout from the user. The string is the label. Function returns a string so it is stored in x
+print(type(x))
+
+y = int(x) + 1 #We want to print 1 + 1, but the issue is that x is stored as a string and we cannot concatenate 2 values of different types. We need to convert string 1 into a number and python has some methods for that. 
+print(f"x: {x}, y: {y}")
+#int(x) #Number to ineger
