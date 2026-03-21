@@ -79,10 +79,25 @@ print(round(2.9))
 print(abs(-2.9))  # Returns the absolute number
 print(math.ceil(2.2))  # Getting the cieling of a number
 
-#Other useful functions
-x = input("x: ") #Gets inout from the user. The string is the label. Function returns a string so it is stored in x
+# Other useful functions
+# Gets inout from the user. The string is the label. Function returns a string so it is stored in x
+x = input("x: ")
 print(type(x))
 
-y = int(x) + 1 #We want to print 1 + 1, but the issue is that x is stored as a string and we cannot concatenate 2 values of different types. We need to convert string 1 into a number and python has some methods for that. 
+# We want to print 1 + 1, but the issue is that x is stored as a string and we cannot concatenate 2 values of different types. We need to convert string 1 into a number and python has some methods for that.
+y = int(x) + 1
 print(f"x: {x}, y: {y}")
-#int(x) #Number to ineger
+# int(x) #Number to ineger
+
+
+# Conditional statements
+temperature = 15
+if temperature > 30:
+    print("It's warm")
+    print("Drink water")
+elif temperature > 20:
+    print("It's nice")
+else:
+    print("It's cold")
+print("Done")
+#Indentations matter, after the colon, you indent the phrase to ensure the statement will be printed, if you want it to end, remove the indentation on the last line. If you want multiple conditions, you use "elif", you use the same indentation pattern with the elif statement. You can also use the else block, if none of the previous statements are true, you use the else block and everything will be executed in that block. 
